@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teacher-lesson-plan-ai-copilot"
+version = "0.1.0"
+description = "Indonesian EdTech AI copilot helping teachers author Kurikulum Merdeka lesson plans and assessments with full human control."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+
+[project.scripts]
+teacher-copilot = "teacher_copilot.cli:main"
