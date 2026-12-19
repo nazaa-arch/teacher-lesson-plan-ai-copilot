@@ -1,5 +1,7 @@
 # Teacher & Lesson-Plan AI Copilot (EdTech Indonesia)
 
+[![CI](https://github.com/nazaa-arch/teacher-lesson-plan-ai-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/teacher-lesson-plan-ai-copilot/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 An Indonesian EdTech AI copilot helping teachers author **Kurikulum Merdeka** lesson plans (*Modul Ajar*) and assessments (*Asesmen Diagnostik, Formatif, & Sumatif*) with **full human-in-the-loop teacher control**.
 
 Built around the principle that AI assists teachers with structured drafts, differentiated instruction ideas, and HOTS rubrics—while **every pedagogical decision, edit, lock, and final sign-off stays under the teacher's authority**.
