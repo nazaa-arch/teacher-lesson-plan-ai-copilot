@@ -1,6 +1,6 @@
 {
   "name": "teacher-lesson-plan-ai-copilot",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Indonesian EdTech AI copilot helping teachers author Kurikulum Merdeka lesson plans and assessments with full human control.",
   "scripts": {
